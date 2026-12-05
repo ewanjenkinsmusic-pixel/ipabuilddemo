@@ -1,0 +1,7 @@
+{
+  "appId": "com.leftearboost.app",
+  "appName": "Left Ear Boost",
+  "webDir": "www",
+  "backgroundColor": "#18181c",
+  "ios": { "contentInset": "never" }
+}
